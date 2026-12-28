@@ -59,6 +59,15 @@ Odsek 1 stanovuje prísnu prekluzívnu trojmesačnú lehotu plynúcu od zverejne
 
 Odsek 2 upravuje kumuláciu základov námietok. Namietateľ môže oprieť svoje námietky o jedno staršie právo alebo o viacero starších práv súčasne, pokiaľ patria tomu istému majiteľovi, čím sa umožňuje efektívne spojenie viacerých právnych titulov (napríklad staršej ochrannej známky aj nezapísaného označenia s dobrým menom) do jedného konania. Rovnako je možné rozsahovo diferencovať námietky – smerovať ich len proti časti tovarov alebo služieb prihlášky a oprieť ich len o časť tovarov alebo služieb, pre ktoré je staršie právo chránené. Táto flexibilita reflektuje princíp proporcionality: ochrana sa poskytuje len v rozsahu skutočnej kolízie záujmov.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Spv/1/2020](https://obcan.justice.sk/content/public/item/55303349-3c4b-482d-b82e-27e36f0c8471) — 26. 10. 2022, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Spv-1-2020.md)
+  > „Existencia pravdepodobnosti zámeny je imanentnou súčasťou námietkového dôvodu podľa cit. ustanovenia, pričom vzhľadom na skutočnosť v tomto prípade ide o relatívnu zápisnú prekážku, je zrejmé, že dôkazy resp. odôvodnenie v zmysle § 30 cit. zákona majú preukazovať o. i. (zhodnosť/podobnosť označenia) aj túto existenciu pravdepodobnosti zámeny.“
+  >
+  > „Vychádzajúc z normatívneho textu obsiahnutého v § 30 a § 31 zákona č. 506/2009 Z.z. kasačný súd uvádza, že námietkové konanie možno rozdeliť do dvoch štádií. V rámci prvého štádia námietkového konania úrad posudzuje, či doručené námietky spĺňajú, ako už kasačný súd popísal vyššie, tzv. formálne podmienky resp. obsahové náležitosti upravené v § 30 zákona č. 506/2009 Z.z. (t.j. aktívna legitimácia, dodržanie lehoty, odôvodnenie a dôkazy). V tomto prvom štádiu námietkového konania tak ešte do konania nevstupuje prihlasovateľ.“
+  >
+  > „Konanie o námietkach následne vstupuje do druhého štádia až za predpokladu, že námietky boli podané riadne a včas (a teda konanie o námietkach nebude zastavené). Až v tomto druhom štádiu námietkového konania úrad upovedomí o námietkach prihlasovateľa a vyzve ho, aby sa k nim v určenej lehote vyjadril.“
+
 ### § 31
 
 **Doslovné znenie:**
@@ -83,6 +92,13 @@ Odseky 2 a 3 zabezpečujú kontradiktórnosť konania: ak námietky formálne ob
 Odseky 4 a 5 predstavujú jadro meritórneho rozhodovania: úrad posúdi, či existuje niektorý z relatívnych dôvodov podľa § 7 uplatnených namietateľom. Pri kladnom závere prihlášku zamietne (opäť s možnosťou čiastočného zamietnutia len pre kolidujúce tovary alebo služby), pri zápornom závere námietky zamietne a konanie o prihláške pokračuje smerom k zápisu.
 
 Odseky 6 a 7 upravujú dôvody zastavenia konania o námietkach odlišné od formálneho nedostatku podľa odseku 1 – ide o odpadnutie dôvodu námietky (napríklad zánik staršieho práva, na ktorom boli námietky založené) a o fikciu späťvzatia námietok pri udelení písomného súhlasu namietateľa so zápisom. Tento súhlas (tzv. letter of consent) je praktickým nástrojom zmierlivého riešenia kolízií mimo formálneho sporu, ktorý zákon výslovne priznáva procesné účinky rovnocenné so späťvzatím návrhu.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Spv/1/2020](https://obcan.justice.sk/content/public/item/55303349-3c4b-482d-b82e-27e36f0c8471) — 26. 10. 2022, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Spv-1-2020.md)
+  > „Je zrejmé, že pokiaľ niektorá z týchto podmienok resp. náležitostí absentuje, žalovaný (sťažovateľ) nebude schopný námietku vecne preskúmať, čo je aj logickým dôvodom, pre ktorý zákonodarca v § 31 ods. 1 zákona č. 506/ 2009 Z. z. ustanovil pre tento prípad postup spočívajúci v zastavení konania.“
+  >
+  > „Súčasne kasačný súd poukazuje aj na skutočnosť, ktorá podľa kasačného súdu podporuje jeho záver a to, že v zmysle § 31 ods. 1 zákona č. 506/2009 Z.z. sa rozhodnutie o zastavení konania doručí len namietateľovi (a nie prihlasovateľovi). Podľa kasačného súdu z uvedeného vyplýva, že už samotná právna úprava v prípade zastavenia konania z dôvodu, že námietky neboli podané riadne a včas, nepredpokladá zásah do práv prihlasovateľa a preto neprikazuje úradu také rozhodnutie doručiť aj prihlasovateľovi.“
 
 ### § 32
 
@@ -178,6 +194,14 @@ Odsek 2 upravuje osobitnú kategóriu zrušenia na základe už vydaného súdne
 
 Odsek 4 opakuje už známy princíp proporcionality – čiastočné zrušenie len pre dotknuté tovary alebo služby. Odsek 5 rieši otázku časových účinkov zrušenia, ktoré primárne pôsobí od podania návrhu, avšak na žiadosť účastníka a pri preukázaní právneho záujmu môže úrad určiť aj skorší deň, ku ktorému dôvod zrušenia reálne nastal (napríklad okamih uplynutia päťročnej doby nepoužívania). Odsek 6 umožňuje zrušenie výnimočne aj po zániku známky (napríklad uplynutím doby platnosti alebo vzdaním sa), pokiaľ navrhovateľ preukáže právny záujem – typicky ide o situácie, keď má navrhovateľ záujem na určení, že známka bola nepoužívaná už počas jej predchádzajúcej existencie, napríklad pre účely súvisiaceho súdneho sporu.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3Sžhuv/8/2012](https://obcan.justice.sk/content/public/item/e5ea5466-0a04-473a-853b-f3e3145e63e2) — 26. 11. 2013, rozsudok · [karta rozhodnutia](judikatura/NS-SR-3Sžhuv-8-2012.md)
+  > „Za používanie, právne významné pre zachovanie ochrany potom možno považovať len také používanie, ktoré svojím kvalifikovaným rozsahom odôvodňuje predpoklad vytvorenia alebo udržania väzby medzi ochrannou známkou a na ňu viazanými tovarmi a službami vo vedomí spotrebiteľskej verejnosti alebo jej relevantnej časti.“
+  >
+  > „Pri posudzovaní dôvodnosti návrhu na výmaz ochrannej známky podaného v zmysle § 16 ods. 4 zák. č. 55/1997 Z.z., ktorý sa považuje za návrh na zrušenie ochrannej známky v zmysle § 34 ods. 1 písm. a/ zák. č. 506/2009 Z.z. platí domnienka, že ochranná známka sa na území SR nepoužívala v rozhodnom období a dôkazné bremeno na preukázanie opaku leží na majiteľovi napadnutej ochrannej známky. Tento musí relevantným spôsobom preukázať, že zapísaná ochranná známka bola skutočne v rozhodnom období (počas nepretržitého obdobia najmenej piatich rokov) používaná, pričom v prípade neunesenia dôkazného bremena hrozí, že Úrad na návrh tretej osoby napadnutú ochrannú známku zruší a toto zrušenie je účinné odo dňa podania návrhu na jej zrušenie.“
+  *Poznámka:* Vec sa týkala návrhu na výmaz podaného ešte podľa zákona č. 55/1997 Z. z., ktorý sa podľa § 54 ods. 3 posúdil ako návrh na zrušenie podľa § 34 ods. 1 písm. a).
+
 ### § 35
 
 **Doslovné znenie:**
@@ -202,6 +226,15 @@ Odsek 2 zavádza korektív vo vzťahu k relatívne miernejším absolútnym dôv
 Odsek 3 upravuje neplatnosť z relatívnych dôvodov, symetricky s úpravou námietok v § 30, avšak s dôležitým rozdielom, že tu neexistuje prekluzívna lehota viazaná na zverejnenie prihlášky – návrh na vyhlásenie neplatnosti z dôvodov podľa § 7 môže byť v zásade podaný kedykoľvek počas existencie zápisu (s výhradou prípadného strpenia používania podľa § 35a). Podmienky existencie staršieho práva sa posudzujú vždy k rozhodujúcemu dňu (podanie prihlášky alebo vznik práva prednosti) napadnutej známky, nie k okamihu podania samotného návrhu na neplatnosť.
 
 Odsek 4 opäť umožňuje návrh aj po zániku známky pri preukázaní právneho záujmu, analogicky k § 34 ods. 6. Odsek 5 stanovuje kľúčový hmotnoprávny účinok vyhlásenia neplatnosti – ide o účinok ex tunc: na známku sa hľadí, ako by k jej zápisu nikdy nedošlo, čo zásadne odlišuje neplatnosť od zrušenia, ktoré pôsobí len do budúcnosti (respektíve od okamihu určeného podľa § 34 ods. 5). Odsek 6 opäť zaručuje proporcionálne, len čiastočné vyhlásenie neplatnosti pri dôvodoch týkajúcich sa len časti tovarov alebo služieb.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [8Sžh/1/2015](https://obcan.justice.sk/content/public/item/fe15fa42-65e3-415a-adce-d2d9d1d9d3c2) — 25. 5. 2017, rozsudok · [karta rozhodnutia](judikatura/NS-SR-8Sžh-1-2015.md)
+  > „Z dikcie ustanovenia § 35 ods. 3 ZoOZ nevyplýva záver, ku ktorému dospel žalovaný, že na vyhlásenie ochrannej známky za neplatnú postačuje, ak dôvod neplatnosti existoval v čase podania návrhu. Podľa názoru odvolacieho súdu tento dôvod musí existovať aj v čase vydania rozhodnutia. Správny orgán musí pri svojom rozhodovaní prihliadnuť na všetky skutočnosti, ktoré počas konania vyšli najavo a ktoré majú vplyv na jeho rozhodnutie.“
+  >
+  > „Z toho plynie, že dôvod na vyhlásenie ochrannej známky za neplatnú musí existovať aj v čase rozhodovania o vyhlásení neplatnosti ochrannej známky; nepostačuje, že existoval v čase podania návrhu.“
+- *NS SR* [8Sžh/2/2016](https://obcan.justice.sk/content/public/item/cbeb30cc-680d-4462-83ef-279c7cb8d506) — 27. 9. 2018, rozsudok · [karta rozhodnutia](judikatura/NS-SR-8Sžh-2-2016.md)
+  > „Aj podľa názoru odvolacieho súdu každý kto je v § 7 uvedený ako oprávnený podať námietky môže dôvody, z ktorých je oprávnený namietať proti zápisu prihláseného označenia do registra, uplatniť návrhom na vyhlásenie ochrannej známky za neplatnú.“
 
 ### § 35a
 

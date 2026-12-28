@@ -68,6 +68,11 @@ Pojem staršej ochrannej známky je kľúčový pre celý systém relatívnych p
 
 Ustanovenie upravuje tzv. absolútne dôvody zamietnutia zápisu — prekážky, ktoré sa posudzujú z úradnej moci bez ohľadu na práva tretích osôb a týkajú sa samotnej povahy alebo vlastností prihláseného označenia. Písmená a) až e) postihujú označenia, ktoré vôbec nemôžu plniť rozlišovaciu funkciu ochrannej známky — či už pre nespôsobilosť podľa § 2, absenciu rozlišovacej spôsobilosti vo všeobecnosti, výlučne opisný charakter (písmeno c), druhovosť alebo zaužívanosť označenia (písmeno d), alebo funkčnosť tvaru, resp. inej vlastnosti výrobku (písmeno e), ktorá bráni monopolizácii technického riešenia alebo estetickej hodnoty prostredníctvom známkového práva namiesto patentového či dizajnového. Písmená f) až m) postihujú označenia z dôvodov verejného záujmu — rozpor s verejným poriadkom alebo dobrými mravmi, klamlivosť, neoprávnené použitie chránených znakov a symbolov, absencia dobrej viery pri podaní prihlášky (tzv. špekulatívne prihlášky) a kolízia s chránenými označeniami pôvodu, zemepisnými označeniami či odrodami rastlín. Odsek 2 zavádza korektív tzv. druhotnej rozlišovacej spôsobilosti (acquired distinctiveness, secondary meaning) pre dôvody podľa odseku 1 písmen b) až d): aj pôvodne opisné či druhové označenie možno zapísať, ak prihlasovateľ preukáže, že v dôsledku dlhodobého používania na trhu nadobudlo rozlišovaciu spôsobilosť ešte pred podaním prihlášky.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4Sžh/2/2016](https://www.nsud.sk/data/att/da3/566835.04529e.pdf) — 12. 9. 2017, rozsudok · [karta rozhodnutia](judikatura/NS-SR-4Sžh-2-2016.md)
+  > „Najvyšší súd SR sa stotožňuje s názorom žalovaného ako aj krajským súdom, že nie je podstatné, kto je podávateľom pripomienok, či vôbec niekto pripomienky proti prihláške ochrannej známky podá, pretože v ustanovení § 5 ods. 1 zákona č. 506/2009 Z. z. sú upravené zápisné prekážky, ktoré je Úrad povinný uplatniť ex offo. V spornom prípade tak bolo rozhodnuté len to, či skutočnosti, ktoré vyplynuli počas konania o prihláške napadnutej ochrannej známky, osvedčujú existenciu/neexistenciu dobrej viery prihlasovateľa pri podaní prihlášky ochrannej známky a nie je tak podstatné, ako sa Úrad s týmito skutočnosťami oboznámil, resp. kto Úrad o týchto skutočnostiach informoval.“
+
 ### § 7
 
 **Doslovné znenie:**
@@ -86,6 +91,11 @@ Ustanovenie upravuje tzv. absolútne dôvody zamietnutia zápisu — prekážky,
 > j) osobou, ktorá je dotknutá na svojich právach prihláškou, ktorá nebola podaná v dobrej viere.
 
 Na rozdiel od § 5 upravuje § 7 relatívne dôvody zamietnutia zápisu — prekážky, ktoré úrad neskúma z úradnej povinnosti, ale iba na základe včas podaných námietok podľa § 30 zo strany oprávnenej osoby. Písmená a) a b) chránia majiteľa staršej ochrannej známky proti zhodným alebo zameniteľným označeniam (písmeno a), ako aj proti tzv. rozrieďovaciu ujmu (dilution) u známok s dobrým menom, kde ochrana presahuje princíp špeciality a chráni aj proti použitiu pre nepodobné tovary alebo služby (písmeno b). Písmená c) a d) poskytujú analogickú ochranu užívateľovi všeobecne známej známky. Písmeno e) rieši typickú situáciu tzv. agentskej prihlášky, keď obchodný zástupca zahraničného majiteľa známky (chránenej v štáte Parížskej únie alebo členskom štáte WTO) prihlási zhodné alebo podobné označenie vo vlastnom mene bez súhlasu principála. Písmená f) až j) rozširujú okruh oprávnených namietateľov o užívateľov nezapísaných označení s viac než miestnym dosahom, fyzické osoby chránené právom na ochranu osobnosti, majiteľov skorších priemyselných práv, nositeľov autorských práv a napokon každého, koho práva boli dotknuté prihláškou podanou zjavne mimo dobrej viery. Spoločným menovateľom všetkých relatívnych dôvodov je, že ich uplatnenie závisí výlučne od aktivity dotknutej osoby v námietkovom konaní — bez podania námietok úrad tieto okolnosti z vlastnej iniciatívy neskúma.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3Spv/1/2019](https://obcan.justice.sk/content/public/item/544b847a-3525-48a5-bc14-c5e253105f61) — 26. 2. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-3Spv-1-2019.md)
+  > „Kasačný súd konštatuje, že podstatným bolo posúdenie možnosti zameniteľnosti dominantného prvku na ochrannej známke označenie ,,MOSCATO“, pre bežného spotrebiteľa označenie moscato priamo evokuje jeho druhový význam, odrodu muškátového vína. Toto označenie nemá dištinktívnu spôsobilosť, a preto nemožno pri skúmaní zameniteľnosti naň prihliadať.“
 
 ### § 7a
 
@@ -392,6 +402,11 @@ Ustanovenie upravuje triedenie tovarov a služieb podľa Niceskej dohody o medzi
 > (2) Ak podanie neobsahuje údaje a náležitosti podľa odseku 1, úrad prihlasovateľa vyzve na ich doplnenie a na tento účel mu určí lehotu, ktorá nemôže byť kratšia ako dva mesiace. V tomto prípade je dňom podania prihlášky deň doručenia podania, ktorým prihlasovateľ tieto údaje a náležitosti doplnil, inak sa prihláška považuje za nepodanú.
 
 Ustanovenie určuje deň podania prihlášky ako kľúčový okamih zakladajúci právo prednosti podľa § 26 — nejde nevyhnutne o deň, keď prihlasovateľ podal kompletnú prihlášku so všetkými náležitosťami podľa § 24 ods. 2, ale o deň doručenia podania obsahujúceho aspoň minimálne obsahové náležitosti podľa odseku 1: prejav úmyslu žiadať o zápis, identifikačné a kontaktné údaje prihlasovateľa a vyjadrenie označenia spolu so zoznamom tovarov a služieb (§ 24 ods. 2 písm. d) a e)). Odsek 2 rieši situáciu neúplného podania — úrad vyzve prihlasovateľa na doplnenie v primeranej lehote (minimálne dvojmesačnej), pričom pri riadnom doplnení sa za deň podania považuje až deň doručenia doplňujúceho podania (nie pôvodné, neúplné podanie), inak sa prihláška považuje za nepodanú, čo má zásadný dosah na poradie práva prednosti voči neskorším prihláškam zhodných alebo podobných označení.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2Sžnč/3/2012](https://obcan.justice.sk/content/public/item/6b2cafcf-d7b7-40e3-8db9-7a06b738bd9d) — 18. 4. 2013, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2Sžnč-3-2012.md)
+  > „Ak by navrhovateľ reagoval na výzvu odporcu a žiadosť o zápis ochrannej známky by opravil v zmysle § 25 zákona č. 506/2009 Z.z., odporca by vo veci ďalej konal; na tomto mieste Najvyšší súd Slovenskej republiky uvádza, že na náležitosti ochrannej známky podľa zákona č. 506/2009 Z.z. sa nevzťahujú ustanovenia § 34, § 35 ani § 40 Občianskeho zákonníka, tak ako to uvádza navrhovateľ.“
 
 ### § 26
 
