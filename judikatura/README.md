@@ -14,6 +14,4 @@ Tento priečinok obsahuje rozhodnutia citované v komentári — 7 rozhodnutí, 
 | NS SR | [8Sžh/2/2016](NS-SR-8Sžh-2-2016.md) | 27. 9. 2018 | rozsudok | § 35 | [NS-SR-8Sžh-2-2016.md](NS-SR-8Sžh-2-2016.md) |
 | NSS SR | [6Spv/1/2020](NSS-SR-6Spv-1-2020.md) | 26. 10. 2022 | rozsudok | § 30; § 31 | [NSS-SR-6Spv-1-2020.md](NSS-SR-6Spv-1-2020.md) |
 
-**Ustanovenia bez judikatúry z miestnych zdrojov (59):** § 1, § 2, § 3, § 7a, § 7b, § 7c, § 8, § 8a, § 12, § 13, § 14, § 14a, § 14b, § 15, § 18, § 20, § 21, § 22, § 23, § 24, § 24a, § 26, § 27, § 28, § 29, § 32, § 32a, § 33, § 35a, § 36, § 37, § 37a, § 38, § 39, § 40, § 41, § 41a, § 42, § 42a, § 43, § 44, § 44a, § 45, § 45a, § 46, § 47, § 48, § 49, § 50, § 51, § 52, § 53, § 54, § 54a, § 54b, § 54c, § 55, § 56, § 57
-
-Ďalších 4 ustanovení s kandidátmi v miestnom indexe bude preskúmaných v ďalšom kole.
+**Ustanovenia bez judikatúry z miestnych zdrojov (63):** § 1, § 2, § 3, § 4, § 7a, § 7b, § 7c, § 8, § 8a, § 11, § 12, § 13, § 14, § 14a, § 14b, § 15, § 17, § 18, § 19, § 20, § 21, § 22, § 23, § 24, § 24a, § 26, § 27, § 28, § 29, § 32, § 32a, § 33, § 35a, § 36, § 37, § 37a, § 38, § 39, § 40, § 41, § 41a, § 42, § 42a, § 43, § 44, § 44a, § 45, § 45a, § 46, § 47, § 48, § 49, § 50, § 51, § 52, § 53, § 54, § 54a, § 54b, § 54c, § 55, § 56, § 57
