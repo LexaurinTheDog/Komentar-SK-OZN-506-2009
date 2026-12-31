@@ -159,6 +159,14 @@ Ustanovenie zakotvuje tzv. povinnosť skutočného používania ochrannej známk
 
 Ustanovenie je jadrom hmotnoprávnej ochrany — vymedzuje pozitívny obsah výlučného práva majiteľa (odsek 1, vrátane práva používať symbol ®) a negatívny obsah spočívajúci v práve zakázať tretím osobám bez súhlasu používať v obchodnom styku zhodné alebo zameniteľné označenie (odsek 2), pričom rozlišuje tri stupne ochrany zodpovedajúce trom kategóriám kolízií podľa práva EÚ: dvojitá zhodnosť označenia a tovarov/služieb (písmeno a) bez potreby preukazovať pravdepodobnosť zámeny, klasická kolízia založená na pravdepodobnosti zámeny vrátane pravdepodobnosti asociácie (písmeno b), a rozšírená ochrana známok s dobrým menom presahujúca princíp špeciality (písmeno c). Odsek 3 demonštratívne vymenúva spôsoby zásahu (umiestňovanie na tovare, ponuka, dovoz a vývoz, použitie v reklame, použitie ako súčasť obchodného mena a porovnávacia reklama v rozpore s osobitným predpisom). Odsek 4 zavádza osobitné oprávnenie zabrániť tranzitu falšovaného tovaru cez územie Slovenskej republiky bez prepustenia do voľného obehu (transpozícia judikatúry k tzv. tranzitným prípadom), s výhradou tzv. deklarantovej obrany, ak preukáže, že majiteľ nemôže zakázať uvedenie tovaru na trh v krajine konečného určenia. Odseky 5 až 7 dopĺňajú osobitné nástroje ochrany — právo požadovať nápravu od vydavateľov slovníkov reprodukujúcich známku ako druhový pojem, ochranu proti zneužitiu zápisu na meno obchodného zástupcu a ochranu proti prípravným úkonom smerujúcim k porušeniu práv (obaly, štítky, ochranné prvky).
 
+**Nebezpečenstvo zámeny pôvodu.** Pri posudzovaní označení predajní a šperkov okresný súd skúmal, či verejnosť môže pripísať tovary rovnakému podnikateľovi alebo hospodársky prepojeným subjektom. Nežiadal dôkaz o už uskutočnenej zámene. Osobitne skúmal aj podmienky používania vlastného obchodného mena podľa vtedajšieho § 14 ods. 1.
+
+*Okresný súd Košice I, rozsudok zo dňa 8. 2. 2016, [31CbPv/1/2015](https://obcan.justice.sk/content/public/item/185b9339-5503-4a1e-b63e-c059a848e7b0), ECLI:SK:OSKE1:2016:7115208891.1.*
+
+**Rozlišovacie prvky v konkrétnom označení.** Pri porovnaní „A BRILIANT“ s označeniami „Brilliant“ a „Zlatníctvo Brilliant“ krajský súd zdôraznil úvodné písmeno, rozdiel v počte písmen l a opisný význam slova označujúceho druh predajne. V tomto skutkovom rámci potvrdil zamietnutie zákazu (body 26 až 29).
+
+*Krajský súd v Košiciach, rozsudok zo dňa 29. 12. 2016, [4Cob/144/2016](https://obcan.justice.sk/content/public/item/21480802-5ab7-41cc-8cea-909434b2c40c), ECLI:SK:KSKE:2016:7115208891.2.*
+
 ### § 8a
 
 **Doslovné znenie:**
@@ -232,6 +240,10 @@ Ustanovenie rieši osobitnú otázku zábezpeky (kaucie) pri nariadení neodklad
 > (3) Majiteľ ochrannej známky je povinný strpieť, ak tretia osoba používa v obchodnom styku označenie, ktoré má len miestny dosah, jeho používanie sa začalo pred dňom podania prihlášky alebo pred dňom práva prednosti ochrannej známky a rozsah jeho používania sa nezmenil.
 
 Ustanovenie zakotvuje tri kategórie zákonných obmedzení výlučného práva majiteľa ochrannej známky, ktoré sú nevyhnutným korelátom širokého rozsahu ochrany podľa § 8. Písmeno a) chráni používanie vlastného mena fyzickou osobou (nie právnickou osobou — táto výnimka sa od predchádzajúcej právnej úpravy zúžila len na fyzické osoby, v súlade so smernicou 2015/2436). Písmeno b) chráni tzv. opisné používanie údajov o druhu, kvalite, množstve, účele, hodnote, zemepisnom pôvode a ďalších vlastnostiach tovaru alebo služby. Písmeno c) chráni tzv. referenčné používanie známky na označenie účelu tovaru alebo služby, typicky pri príslušenstve a náhradných dieloch (napríklad výrobca autodielov smie uviesť, že diel je určený pre vozidlá konkrétnej značky). Odsek 2 podmieňuje uplatnenie všetkých troch výnimiek testom čestného používania (honest practices) — súladom s obchodnými zvyklosťami, dobrými mravmi a pravidlami hospodárskej súťaže; ak tretia osoba tieto medze prekročí (napríklad vyvoláva dojem obchodného prepojenia s majiteľom), výnimka sa neuplatní. Odsek 3 dopĺňa povinnosť strpieť používanie označenia s výlučne miestnym dosahom, ktoré vzniklo pred dňom podania prihlášky alebo právom prednosti a jeho rozsah sa odvtedy nezmenil — ide o ochranu tzv. predchádzajúcich miestnych práv.
+
+**Obchodné meno podľa úpravy z roku 2016.** Okresný súd skúmal aj súlad používania označení s obchodnými zvyklosťami, dobrými mravmi a pravidlami hospodárskej súťaže. Vychádzal z výpisu z obchodného registra, zo staršieho živnostenského oprávnenia a z vyjadrení žalovaného. Podmienky vtedajšieho odseku 1 považoval za splnené.
+
+*Okresný súd Košice I, rozsudok zo dňa 8. 2. 2016, [31CbPv/1/2015](https://obcan.justice.sk/content/public/item/185b9339-5503-4a1e-b63e-c059a848e7b0), ECLI:SK:OSKE1:2016:7115208891.1.*
 
 ### § 14a
 
